@@ -42,7 +42,7 @@ const Testimonials = () => {
           {testimonials.map((testimonial, index) => (
             <div
               key={index}
-              className="bg-orange-50 rounded-lg shadow-lg p-8 flex flex-col items-center text-center transform transition duration-500 hover:scale-105"
+              className="bg-gray-50 rounded-lg shadow-lg p-8 flex flex-col items-center text-center transform transition duration-500 hover:scale-105"
             >
               <img
                 src={testimonial.avatar}

@@ -25,7 +25,7 @@ const Services = () => {
   ];
 
   return (
-    <section className="bg-orange-50 py-20">
+    <section className="bg-gray-50 py-20">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
           <h2 className="text-4xl font-bold text-slate-800">Our Services</h2>
@@ -39,7 +39,7 @@ const Services = () => {
               key={index}
               className="bg-white rounded-lg shadow-lg p-8 flex flex-col items-center text-center transform transition duration-500 hover:scale-105"
             >
-              <div className="bg-orange-600 text-white rounded-full p-4 mb-6">
+              <div className="bg-blue-600 text-white rounded-full p-4 mb-6">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   className="h-8 w-8"

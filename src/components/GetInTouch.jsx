@@ -6,7 +6,7 @@ const GetInTouch = () => {
       icon: (
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          className="h-6 w-6 text-orange-600"
+          className="h-6 w-6 text-blue-600"
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
@@ -26,7 +26,7 @@ const GetInTouch = () => {
       icon: (
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          className="h-6 w-6 text-orange-600"
+          className="h-6 w-6 text-blue-600"
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
@@ -46,7 +46,7 @@ const GetInTouch = () => {
       icon: (
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          className="h-6 w-6 text-orange-600"
+          className="h-6 w-6 text-blue-600"
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
@@ -70,7 +70,7 @@ const GetInTouch = () => {
   ];
 
   return (
-    <section className="bg-orange-50 py-20">
+    <section className="bg-gray-50 py-20">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
           {/* Left Section */}
@@ -85,9 +85,7 @@ const GetInTouch = () => {
             <div className="space-y-8">
               {contactInfo.map((item, index) => (
                 <div key={index} className="flex items-start space-x-4">
-                  <div className="bg-orange-100 p-3 rounded-lg">
-                    {item.icon}
-                  </div>
+                  <div className="bg-blue-100 p-3 rounded-lg">{item.icon}</div>
                   <div>
                     <h3 className="text-lg font-bold text-slate-800">
                       {item.title}
@@ -180,7 +178,7 @@ const GetInTouch = () => {
               <div>
                 <button
                   type="submit"
-                  className="w-full bg-orange-900 text-white font-bold py-3 px-6 rounded-lg hover:bg-orange-800 transition duration-300"
+                  className="w-full bg-blue-700 text-white font-bold py-3 px-6 rounded-lg shadow-md shadow-blue-300/60 transition duration-300 hover:bg-blue-800"
                 >
                   Request a Callback
                 </button>

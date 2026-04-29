@@ -90,7 +90,7 @@ const CorePrinciples = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12">
           {principles.map((principle, index) => (
             <div key={index} className="flex flex-col items-center">
-              <div className="bg-orange-900 text-white w-20 h-20 rounded-2xl flex items-center justify-center mb-4">
+              <div className="bg-blue-900 text-white w-20 h-20 rounded-2xl flex items-center justify-center mb-4">
                 {principle.icon}
               </div>
               <h3 className="text-lg font-medium text-slate-800 text-center">

@@ -21,7 +21,7 @@ const About = () => {
               market, or looking for the best loan options, we are here to guide
               you every step of the way.
             </p>
-            <button className="bg-orange-600 text-white font-bold py-3 px-8 rounded-lg hover:bg-orange-700 transition duration-300">
+            <button className="bg-blue-600 text-white font-bold py-3 px-8 rounded-lg hover:bg-blue-700 transition duration-300">
               Read More
             </button>
           </div>

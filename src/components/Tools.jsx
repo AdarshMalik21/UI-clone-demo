@@ -41,9 +41,9 @@ const Tools = () => {
           {tools.map((tool, index) => (
             <div
               key={index}
-              className="bg-orange-50 rounded-lg shadow-lg p-8 flex flex-col items-center text-center transform transition duration-500 hover:scale-105"
+              className="bg-gray-50 rounded-lg shadow-lg p-8 flex flex-col items-center text-center transform transition duration-500 hover:scale-105"
             >
-              <div className="bg-orange-600 text-white rounded-full p-4 mb-6">
+              <div className="bg-blue-600 text-white rounded-full p-4 mb-6">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   className="h-8 w-8"

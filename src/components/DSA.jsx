@@ -25,7 +25,7 @@ const DSA = () => {
   ];
 
   return (
-    <section className="bg-orange-50 py-20 overflow-hidden">
+    <section className="bg-gray-50 py-20 overflow-hidden">
       <div className="container mx-auto px-4 text-center">
         <h2 className="text-4xl font-bold text-slate-800">Our DSA Strengths</h2>
         <p className="text-slate-600 mt-4 mb-16 max-w-2xl mx-auto">
@@ -48,7 +48,7 @@ const DSA = () => {
             return (
               <div
                 key={index}
-                className={`absolute transform -translate-x-1/2 -translate-y-1/2 p-3 rounded-2xl shadow-lg transition-transform duration-300 hover:scale-110 ${isHighlighted ? "bg-orange-900 text-white" : "bg-white text-slate-800"}`}
+                className={`absolute transform -translate-x-1/2 -translate-y-1/2 p-3 rounded-2xl shadow-lg transition-transform duration-300 hover:scale-110 ${isHighlighted ? "bg-blue-900 text-white" : "bg-white text-slate-800"}`}
                 style={{
                   left: `${x}%`,
                   top: `${y}%`,
@@ -77,7 +77,7 @@ const DSA = () => {
 
         {/* Center Card */}
         <div className="relative bg-white rounded-2xl shadow-2xl p-8 md:p-12 max-w-md mx-auto -mt-24 md:-mt-48 z-10">
-          <h3 className="text-5xl font-extrabold text-orange-600">50+</h3>
+          <h3 className="text-5xl font-extrabold text-blue-600">50+</h3>
           <p className="text-xl font-bold text-slate-800 mt-2">
             Extensive Lender Network
           </p>

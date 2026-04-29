@@ -6,7 +6,7 @@ const Mission = () => {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Mission Card */}
-          <div className="bg-orange-800 text-white p-8 rounded-2xl shadow-lg flex flex-col">
+          <div className="bg-blue-800 text-white p-8 rounded-2xl shadow-lg flex flex-col">
             <div className="w-16 h-16 bg-white/20 rounded-xl flex items-center justify-center mb-6">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -38,7 +38,7 @@ const Mission = () => {
           </div>
 
           {/* Vision Card */}
-          <div className="bg-orange-600 text-white p-8 rounded-2xl shadow-lg flex flex-col">
+          <div className="bg-blue-600 text-white p-8 rounded-2xl shadow-lg flex flex-col">
             <div className="w-16 h-16 bg-white/20 rounded-xl flex items-center justify-center mb-6">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
